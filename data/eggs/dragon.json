@@ -1,15 +1,33 @@
 {
   "id": "dragon",
   "number": 11,
-  "name": "Dragon’s Egg",
   "category": "Literature",
-  "origin": "Robert L. Forward",
   "year": 1980,
-  "date": "1980",
   "nature": "Related",
-  "themes": "Cosmos · Evolution",
-  "description": "Dragon’s Egg is a neutron star inhabited by intelligent beings whose lives unfold much faster than human lives. The title invokes a cosmic egg.",
   "source": "Robert L. Forward, Dragon’s Egg (1980)",
   "color": "#c38359",
-  "style": "cosmic"
+  "style": "cosmic",
+  "translations": {
+    "en": {
+      "name": "Dragon’s Egg",
+      "origin": "Robert L. Forward",
+      "date": "1980",
+      "themes": "Cosmos · Evolution",
+      "description": "Dragon’s Egg is a neutron star inhabited by intelligent beings whose lives unfold much faster than human lives. The title invokes a cosmic egg."
+    },
+    "fr": {
+      "name": "L’Œuf du dragon",
+      "origin": "Robert L. Forward",
+      "date": "1980",
+      "themes": "Cosmos · Évolution",
+      "description": "L’Œuf du dragon est une étoile à neutrons habitée par des êtres intelligents dont la vie se déroule bien plus vite que celle des humains. Le titre évoque un œuf cosmique."
+    },
+    "es": {
+      "name": "Huevo del dragón",
+      "origin": "Robert L. Forward",
+      "date": "1980",
+      "themes": "Cosmos · Evolución",
+      "description": "El huevo del dragón es una estrella de neutrones habitada por seres inteligentes cuyas vidas transcurren mucho más rápido que las humanas. El título evoca un huevo cósmico."
+    }
+  }
 }

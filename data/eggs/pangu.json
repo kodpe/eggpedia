@@ -1,15 +1,33 @@
 {
   "id": "pangu",
   "number": 4,
-  "name": "Pangu’s Egg",
   "category": "Mythology",
-  "origin": "China",
   "year": 250,
-  "date": "3rd century CE (approx.)",
   "nature": "Symbolic",
-  "themes": "Creation · Separation",
-  "description": "The primordial cosmos resembles a chicken egg in which Pangu develops. Heaven and earth separate as the cosmos emerges from its original unity.",
   "source": "Xu Zheng, Sanwu Liji (preserved in later quotations)",
   "color": "#a9b5a0",
-  "style": "crack"
+  "style": "crack",
+  "translations": {
+    "en": {
+      "name": "Pangu’s Egg",
+      "origin": "China",
+      "date": "3rd century CE (approx.)",
+      "themes": "Creation · Separation",
+      "description": "The primordial cosmos resembles a chicken egg in which Pangu develops. Heaven and earth separate as the cosmos emerges from its original unity."
+    },
+    "fr": {
+      "name": "Œuf de Pangu",
+      "origin": "Chine",
+      "date": "IIIe siècle apr. J.-C. (env.)",
+      "themes": "Création · Séparation",
+      "description": "Le cosmos primordial ressemble à un œuf de poule dans lequel Pangu se développe. Le ciel et la terre se séparent lorsque le cosmos émerge de son unité originelle."
+    },
+    "es": {
+      "name": "Huevo de Pangu",
+      "origin": "China",
+      "date": "Siglo III d. C. (aprox.)",
+      "themes": "Creación · Separación",
+      "description": "El cosmos primordial se asemeja a un huevo de gallina en el que se desarrolla Pangu. El cielo y la tierra se separan cuando el cosmos emerge de su unidad original."
+    }
+  }
 }

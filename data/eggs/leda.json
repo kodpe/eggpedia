@@ -1,15 +1,33 @@
 {
   "id": "leda",
   "number": 3,
-  "name": "Leda’s Eggs",
   "category": "Mythology",
-  "origin": "Ancient Greece",
   "year": -400,
-  "date": "Antiquity",
   "nature": "Literal",
-  "themes": "Birth · Divinity",
-  "description": "In versions of the myth of Leda and Zeus, children of divine ancestry emerge from eggs. Accounts differ on which children hatch from them.",
   "source": "Pseudo-Apollodorus, Bibliotheca 3.10.7",
   "color": "#e3d6bc",
-  "style": "plain"
+  "style": "plain",
+  "translations": {
+    "en": {
+      "name": "Leda’s Eggs",
+      "origin": "Ancient Greece",
+      "date": "Antiquity",
+      "themes": "Birth · Divinity",
+      "description": "In versions of the myth of Leda and Zeus, children of divine ancestry emerge from eggs. Accounts differ on which children hatch from them."
+    },
+    "fr": {
+      "name": "Œufs de Léda",
+      "origin": "Grèce antique",
+      "date": "Antiquité",
+      "themes": "Naissance · Divinité",
+      "description": "Dans certaines versions du mythe de Léda et Zeus, des enfants d’ascendance divine éclosent d’œufs. Les récits divergent sur leur identité."
+    },
+    "es": {
+      "name": "Huevos de Leda",
+      "origin": "Antigua Grecia",
+      "date": "Antigüedad",
+      "themes": "Nacimiento · Divinidad",
+      "description": "En algunas versiones del mito de Leda y Zeus, niños de ascendencia divina nacen de huevos. Los relatos difieren sobre su identidad."
+    }
+  }
 }

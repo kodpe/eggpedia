@@ -1,15 +1,33 @@
 {
   "id": "pokemon",
   "number": 15,
-  "name": "Pokémon Egg",
   "category": "Video games",
-  "origin": "Pokémon",
   "year": 1999,
-  "date": "1999 (Gold and Silver)",
   "nature": "Literal",
-  "themes": "Birth · Discovery",
-  "description": "Pokémon eggs hatch into creatures after being carried by a trainer, introducing a system of breeding and discovery to the main series.",
   "source": "Game Freak, Pokémon Gold and Silver (1999)",
   "color": "#cbd6a4",
-  "style": "spots"
+  "style": "spots",
+  "translations": {
+    "en": {
+      "name": "Pokémon Egg",
+      "origin": "Pokémon",
+      "date": "1999 (Gold and Silver)",
+      "themes": "Birth · Discovery",
+      "description": "Pokémon eggs hatch into creatures after being carried by a trainer, introducing a system of breeding and discovery to the main series."
+    },
+    "fr": {
+      "name": "Œuf Pokémon",
+      "origin": "Pokémon",
+      "date": "1999 (Or et Argent)",
+      "themes": "Naissance · Découverte",
+      "description": "Les œufs Pokémon éclosent après avoir été transportés par un dresseur, introduisant un système de reproduction et de découverte dans la série principale."
+    },
+    "es": {
+      "name": "Huevo Pokémon",
+      "origin": "Pokémon",
+      "date": "1999 (Oro y Plata)",
+      "themes": "Nacimiento · Descubrimiento",
+      "description": "Los huevos Pokémon eclosionan tras ser transportados por un entrenador, introduciendo un sistema de crianza y descubrimiento en la serie principal."
+    }
+  }
 }

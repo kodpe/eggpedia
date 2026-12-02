@@ -1,15 +1,33 @@
 {
   "id": "koschei",
   "number": 6,
-  "name": "Koschei’s Egg",
   "category": "Folklore",
-  "origin": "East Slavic tradition",
   "year": 1855,
-  "date": "19th century (collections)",
   "nature": "Literal",
-  "themes": "Immortality · Death",
-  "description": "In tales of Koschei the Deathless, his death is concealed outside his body, often within a needle hidden inside an egg and other nested containers.",
   "source": "Alexander Afanasyev, Russian Fairy Tales (1855–1863)",
   "color": "#bab49b",
-  "style": "needle"
+  "style": "needle",
+  "translations": {
+    "en": {
+      "name": "Koschei’s Egg",
+      "origin": "East Slavic tradition",
+      "date": "19th century (collections)",
+      "themes": "Immortality · Death",
+      "description": "In tales of Koschei the Deathless, his death is concealed outside his body, often within a needle hidden inside an egg and other nested containers."
+    },
+    "fr": {
+      "name": "Œuf de Kochtcheï",
+      "origin": "Tradition slave orientale",
+      "date": "XIXe siècle (collectes)",
+      "themes": "Immortalité · Mort",
+      "description": "Dans les contes de Kochtcheï l’Immortel, sa mort est cachée hors de son corps, souvent dans une aiguille enfermée dans un œuf et d’autres contenants emboîtés."
+    },
+    "es": {
+      "name": "Huevo de Koschéi",
+      "origin": "Tradición eslava oriental",
+      "date": "Siglo XIX (recopilaciones)",
+      "themes": "Inmortalidad · Muerte",
+      "description": "En los cuentos de Koschéi el Inmortal, su muerte se esconde fuera de su cuerpo, a menudo en una aguja dentro de un huevo y otros recipientes encajados."
+    }
+  }
 }

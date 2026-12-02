@@ -1,15 +1,33 @@
 {
   "id": "angel",
   "number": 12,
-  "name": "Angel’s Egg",
   "category": "Cinema",
-  "origin": "Mamoru Oshii",
   "year": 1985,
-  "date": "1985",
   "nature": "Literal",
-  "themes": "Faith · Mystery",
-  "description": "A girl protects a mysterious egg in a desolate world. Its contents and significance remain deliberately ambiguous.",
   "source": "Angel’s Egg, directed by Mamoru Oshii (1985)",
   "color": "#e6d9cd",
-  "style": "plain"
+  "style": "plain",
+  "translations": {
+    "en": {
+      "name": "Angel’s Egg",
+      "origin": "Mamoru Oshii",
+      "date": "1985",
+      "themes": "Faith · Mystery",
+      "description": "A girl protects a mysterious egg in a desolate world. Its contents and significance remain deliberately ambiguous."
+    },
+    "fr": {
+      "name": "L’Œuf de l’ange",
+      "origin": "Mamoru Oshii",
+      "date": "1985",
+      "themes": "Foi · Mystère",
+      "description": "Une jeune fille protège un œuf mystérieux dans un monde désolé. Son contenu et sa signification restent volontairement ambigus."
+    },
+    "es": {
+      "name": "El huevo del ángel",
+      "origin": "Mamoru Oshii",
+      "date": "1985",
+      "themes": "Fe · Misterio",
+      "description": "Una niña protege un huevo misterioso en un mundo desolado. Su contenido y significado permanecen deliberadamente ambiguos."
+    }
+  }
 }

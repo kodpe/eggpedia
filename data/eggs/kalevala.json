@@ -1,15 +1,33 @@
 {
   "id": "kalevala",
   "number": 5,
-  "name": "Eggs of the Kalevala",
   "category": "Folklore",
-  "origin": "Finland",
   "year": 1835,
-  "date": "1835 (published)",
   "nature": "Literal",
-  "themes": "Creation · Cosmos",
-  "description": "In the creation poem, an aquatic bird lays eggs on Ilmatar’s knee. Their fragments become the earth, sky and celestial bodies.",
   "source": "Elias Lönnrot, Kalevala, Rune I (1849 edition)",
   "color": "#b6c1d0",
-  "style": "crack"
+  "style": "crack",
+  "translations": {
+    "en": {
+      "name": "Eggs of the Kalevala",
+      "origin": "Finland",
+      "date": "1835 (published)",
+      "themes": "Creation · Cosmos",
+      "description": "In the creation poem, an aquatic bird lays eggs on Ilmatar’s knee. Their fragments become the earth, sky and celestial bodies."
+    },
+    "fr": {
+      "name": "Œufs du Kalevala",
+      "origin": "Finlande",
+      "date": "1835 (publication)",
+      "themes": "Création · Cosmos",
+      "description": "Dans le poème de création, un oiseau aquatique pond sur le genou d’Ilmatar. Les fragments des œufs deviennent la terre, le ciel et les astres."
+    },
+    "es": {
+      "name": "Huevos del Kalevala",
+      "origin": "Finlandia",
+      "date": "1835 (publicación)",
+      "themes": "Creación · Cosmos",
+      "description": "En el poema de creación, un ave acuática pone huevos sobre la rodilla de Ilmatar. Sus fragmentos se convierten en la tierra, el cielo y los astros."
+    }
+  }
 }

@@ -1,15 +1,33 @@
 {
   "id": "columbus",
   "number": 8,
-  "name": "Egg of Columbus",
   "category": "History",
-  "origin": "Europe",
   "year": 1565,
-  "date": "1565 (published account)",
   "nature": "Literal",
-  "themes": "Ingenuity · Parable",
-  "description": "An anecdote credits Columbus with making an egg stand upright by flattening its end, demonstrating how a solution seems obvious after discovery.",
   "source": "Girolamo Benzoni, Historia del Mondo Nuovo (1565)",
   "color": "#d8c6a0",
-  "style": "plain"
+  "style": "plain",
+  "translations": {
+    "en": {
+      "name": "Egg of Columbus",
+      "origin": "Europe",
+      "date": "1565 (published account)",
+      "themes": "Ingenuity · Parable",
+      "description": "An anecdote credits Columbus with making an egg stand upright by flattening its end, demonstrating how a solution seems obvious after discovery."
+    },
+    "fr": {
+      "name": "Œuf de Christophe Colomb",
+      "origin": "Europe",
+      "date": "1565 (récit publié)",
+      "themes": "Ingéniosité · Parabole",
+      "description": "Une anecdote attribue à Colomb l’idée de faire tenir un œuf debout en aplatissant son extrémité, montrant qu’une solution paraît évidente après sa découverte."
+    },
+    "es": {
+      "name": "Huevo de Colón",
+      "origin": "Europa",
+      "date": "1565 (relato publicado)",
+      "themes": "Ingenio · Parábola",
+      "description": "Una anécdota atribuye a Colón la idea de mantener un huevo en pie aplastando su extremo, mostrando que una solución parece evidente tras descubrirla."
+    }
+  }
 }

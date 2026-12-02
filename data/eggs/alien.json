@@ -1,15 +1,33 @@
 {
   "id": "alien",
   "number": 10,
-  "name": "Ovomorph",
   "category": "Cinema",
-  "origin": "Alien",
   "year": 1979,
-  "date": "1979",
   "nature": "Literal",
-  "themes": "Parasite · Horror",
-  "description": "The alien egg shelters a facehugger that emerges when a potential host approaches. It is the beginning of a disturbing parasitic life cycle.",
   "source": "Alien, directed by Ridley Scott (1979)",
   "color": "#858d69",
-  "style": "organic"
+  "style": "organic",
+  "translations": {
+    "en": {
+      "name": "Ovomorph",
+      "origin": "Alien",
+      "date": "1979",
+      "themes": "Parasite · Horror",
+      "description": "The alien egg shelters a facehugger that emerges when a potential host approaches. It is the beginning of a disturbing parasitic life cycle."
+    },
+    "fr": {
+      "name": "Ovomorphe",
+      "origin": "Alien",
+      "date": "1979",
+      "themes": "Parasite · Horreur",
+      "description": "L’œuf extraterrestre abrite un facehugger qui émerge à l’approche d’un hôte potentiel. Il marque le début d’un cycle de vie parasitaire inquiétant."
+    },
+    "es": {
+      "name": "Ovomorfo",
+      "origin": "Alien",
+      "date": "1979",
+      "themes": "Parásito · Terror",
+      "description": "El huevo alienígena alberga un abrazacaras que emerge cuando se acerca un huésped potencial. Es el inicio de un inquietante ciclo vital parasitario."
+    }
+  }
 }

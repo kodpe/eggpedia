@@ -1,15 +1,33 @@
 {
   "id": "orphic",
   "number": 1,
-  "name": "Orphic Egg",
   "category": "Mythology",
-  "origin": "Ancient Greece",
   "year": -400,
-  "date": "Antiquity",
   "nature": "Symbolic",
-  "themes": "Creation · Cosmos",
-  "description": "In Orphic cosmogony, the primordial egg gives rise to Phanes, a divine figure associated with creation and light. The serpent-entwined egg became an enduring image of cosmic generation.",
   "source": "Aristophanes, Birds (414 BCE); Orphic Rhapsodies",
   "color": "#c1a16c",
-  "style": "cosmic"
+  "style": "cosmic",
+  "translations": {
+    "en": {
+      "name": "Orphic Egg",
+      "origin": "Ancient Greece",
+      "date": "Antiquity",
+      "themes": "Creation · Cosmos",
+      "description": "In Orphic cosmogony, the primordial egg gives rise to Phanes, a divine figure associated with creation and light. The serpent-entwined egg became an enduring image of cosmic generation."
+    },
+    "fr": {
+      "name": "Œuf orphique",
+      "origin": "Grèce antique",
+      "date": "Antiquité",
+      "themes": "Création · Cosmos",
+      "description": "Dans la cosmogonie orphique, l’œuf primordial donne naissance à Phanès, figure divine associée à la création et à la lumière. L’œuf entouré d’un serpent est devenu une image durable de la génération cosmique."
+    },
+    "es": {
+      "name": "Huevo órfico",
+      "origin": "Antigua Grecia",
+      "date": "Antigüedad",
+      "themes": "Creación · Cosmos",
+      "description": "En la cosmogonía órfica, el huevo primordial da origen a Fanes, figura divina asociada con la creación y la luz. El huevo rodeado por una serpiente se convirtió en una imagen perdurable de la generación cósmica."
+    }
+  }
 }

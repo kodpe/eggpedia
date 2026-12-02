@@ -1,15 +1,33 @@
 {
   "id": "hiranyagarbha",
   "number": 2,
-  "name": "Hiranyagarbha",
   "category": "Religion",
-  "origin": "Vedic India",
   "year": -1000,
-  "date": "Vedic period",
   "nature": "Symbolic",
-  "themes": "Creation · Divinity",
-  "description": "The golden germ celebrated in the Rigveda represents the origin of existence. Later traditions associate this primordial principle with a cosmic egg.",
   "source": "Rigveda 10.121",
   "color": "#d9af52",
-  "style": "cosmic"
+  "style": "cosmic",
+  "translations": {
+    "en": {
+      "name": "Hiranyagarbha",
+      "origin": "Vedic India",
+      "date": "Vedic period",
+      "themes": "Creation · Divinity",
+      "description": "The golden germ celebrated in the Rigveda represents the origin of existence. Later traditions associate this primordial principle with a cosmic egg."
+    },
+    "fr": {
+      "name": "Hiranyagarbha",
+      "origin": "Inde védique",
+      "date": "Période védique",
+      "themes": "Création · Divinité",
+      "description": "Le germe d’or célébré dans le Rigveda représente l’origine de l’existence. Des traditions ultérieures associent ce principe primordial à un œuf cosmique."
+    },
+    "es": {
+      "name": "Hiranyagarbha",
+      "origin": "India védica",
+      "date": "Período védico",
+      "themes": "Creación · Divinidad",
+      "description": "El germen de oro celebrado en el Rigveda representa el origen de la existencia. Tradiciones posteriores asocian este principio primordial con un huevo cósmico."
+    }
+  }
 }

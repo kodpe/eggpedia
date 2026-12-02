@@ -1,15 +1,33 @@
 {
   "id": "beherit",
   "number": 13,
-  "name": "Crimson Beherit",
   "category": "Comics",
-  "origin": "Berserk",
   "year": 1989,
-  "date": "1989 onward (series)",
   "nature": "Related",
-  "themes": "Sacrifice · Transformation",
-  "description": "The Egg of the King is a crimson, egg-shaped artifact with human facial features, associated with a supernatural transformation and sacrifice.",
   "source": "Kentaro Miura, Berserk, Golden Age arc",
   "color": "#a74b49",
-  "style": "organic"
+  "style": "organic",
+  "translations": {
+    "en": {
+      "name": "Crimson Beherit",
+      "origin": "Berserk",
+      "date": "1989 onward (series)",
+      "themes": "Sacrifice · Transformation",
+      "description": "The Egg of the King is a crimson, egg-shaped artifact with human facial features, associated with a supernatural transformation and sacrifice."
+    },
+    "fr": {
+      "name": "Béhérit pourpre",
+      "origin": "Berserk",
+      "date": "Depuis 1989 (série)",
+      "themes": "Sacrifice · Transformation",
+      "description": "L’Œuf du conquérant est un artefact ovoïde pourpre aux traits humains, associé à une transformation surnaturelle et à un sacrifice."
+    },
+    "es": {
+      "name": "Beherit carmesí",
+      "origin": "Berserk",
+      "date": "Desde 1989 (serie)",
+      "themes": "Sacrificio · Transformación",
+      "description": "El Huevo del Rey es un artefacto ovoide carmesí con rasgos humanos, asociado a una transformación sobrenatural y un sacrificio."
+    }
+  }
 }

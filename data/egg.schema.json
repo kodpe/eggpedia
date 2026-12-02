@@ -6,17 +6,13 @@
   "required": [
     "id",
     "number",
-    "name",
     "category",
-    "origin",
     "year",
-    "date",
     "nature",
-    "themes",
-    "description",
     "source",
     "color",
-    "style"
+    "style",
+    "translations"
   ],
   "properties": {
     "id": {
@@ -26,10 +22,6 @@
     "number": {
       "type": "integer",
       "minimum": 1
-    },
-    "name": {
-      "type": "string",
-      "minLength": 1
     },
     "category": {
       "enum": [
@@ -49,16 +41,8 @@
         "Other"
       ]
     },
-    "origin": {
-      "type": "string",
-      "minLength": 1
-    },
     "year": {
       "type": "integer"
-    },
-    "date": {
-      "type": "string",
-      "minLength": 1
     },
     "nature": {
       "enum": [
@@ -66,14 +50,6 @@
         "Symbolic",
         "Related"
       ]
-    },
-    "themes": {
-      "type": "string",
-      "minLength": 1
-    },
-    "description": {
-      "type": "string",
-      "minLength": 1
     },
     "source": {
       "type": "string",
@@ -93,6 +69,61 @@
         "spots",
         "plain"
       ]
+    },
+    "translations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "en",
+        "fr",
+        "es"
+      ],
+      "properties": {
+        "en": {
+          "$ref": "#/$defs/translation"
+        },
+        "fr": {
+          "$ref": "#/$defs/translation"
+        },
+        "es": {
+          "$ref": "#/$defs/translation"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "origin",
+        "date",
+        "themes",
+        "description"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "minLength": 1
+        },
+        "themes": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
     }
   }
 }

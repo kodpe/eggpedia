@@ -1,15 +1,33 @@
 {
   "id": "faberge",
   "number": 9,
-  "name": "Imperial Coronation Egg",
   "category": "Art",
-  "origin": "Russian Empire",
   "year": 1897,
-  "date": "1897",
   "nature": "Literal",
-  "themes": "Royalty · Craft",
-  "description": "A jeweled egg made by the House of Fabergé commemorates the coronation of Nicholas II and contains a miniature imperial coach.",
   "source": "Fabergé Museum, Imperial Coronation Egg (collection documentation)",
   "color": "#d6ae58",
-  "style": "ornate"
+  "style": "ornate",
+  "translations": {
+    "en": {
+      "name": "Imperial Coronation Egg",
+      "origin": "Russian Empire",
+      "date": "1897",
+      "themes": "Royalty · Craft",
+      "description": "A jeweled egg made by the House of Fabergé commemorates the coronation of Nicholas II and contains a miniature imperial coach."
+    },
+    "fr": {
+      "name": "Œuf du couronnement impérial",
+      "origin": "Empire russe",
+      "date": "1897",
+      "themes": "Royauté · Artisanat",
+      "description": "Un œuf joaillier réalisé par la maison Fabergé commémore le couronnement de Nicolas II et contient un carrosse impérial miniature."
+    },
+    "es": {
+      "name": "Huevo de la Coronación Imperial",
+      "origin": "Imperio ruso",
+      "date": "1897",
+      "themes": "Realeza · Artesanía",
+      "description": "Un huevo de joyería creado por la casa Fabergé conmemora la coronación de Nicolás II y contiene una carroza imperial en miniatura."
+    }
+  }
 }

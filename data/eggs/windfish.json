@@ -1,15 +1,33 @@
 {
   "id": "windfish",
   "number": 14,
-  "name": "Wind Fish’s Egg",
   "category": "Video games",
-  "origin": "The Legend of Zelda",
   "year": 1993,
-  "date": "1993",
   "nature": "Literal",
-  "themes": "Dream · Awakening",
-  "description": "A gigantic spotted egg rests atop Mount Tamaranch. It is central to the quest to awaken the Wind Fish and uncover the island’s nature.",
   "source": "Nintendo, The Legend of Zelda: Link’s Awakening (1993)",
   "color": "#e7c2ce",
-  "style": "spots"
+  "style": "spots",
+  "translations": {
+    "en": {
+      "name": "Wind Fish’s Egg",
+      "origin": "The Legend of Zelda",
+      "date": "1993",
+      "themes": "Dream · Awakening",
+      "description": "A gigantic spotted egg rests atop Mount Tamaranch. It is central to the quest to awaken the Wind Fish and uncover the island’s nature."
+    },
+    "fr": {
+      "name": "Œuf du Poisson-Rêve",
+      "origin": "The Legend of Zelda",
+      "date": "1993",
+      "themes": "Rêve · Réveil",
+      "description": "Un gigantesque œuf tacheté repose au sommet du mont Tamaranch. Il est au cœur de la quête visant à réveiller le Poisson-Rêve et à découvrir la nature de l’île."
+    },
+    "es": {
+      "name": "Huevo del Pez del Viento",
+      "origin": "The Legend of Zelda",
+      "date": "1993",
+      "themes": "Sueño · Despertar",
+      "description": "Un gigantesco huevo moteado descansa en la cima del monte Tamaranch. Es central en la búsqueda para despertar al Pez del Viento y descubrir la naturaleza de la isla."
+    }
+  }
 }
