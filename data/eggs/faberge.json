@@ -1,0 +1,15 @@
+{
+  "id": "faberge",
+  "number": 9,
+  "name": "Imperial Coronation Egg",
+  "category": "Art",
+  "origin": "Russian Empire",
+  "year": 1897,
+  "date": "1897",
+  "nature": "Literal",
+  "themes": "Royalty · Craft",
+  "description": "A jeweled egg made by the House of Fabergé commemorates the coronation of Nicholas II and contains a miniature imperial coach.",
+  "source": "Fabergé Museum, Imperial Coronation Egg (collection documentation)",
+  "color": "#d6ae58",
+  "style": "ornate"
+}

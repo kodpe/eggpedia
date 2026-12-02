@@ -1,0 +1,15 @@
+{
+  "id": "pokemon",
+  "number": 15,
+  "name": "Pokémon Egg",
+  "category": "Video games",
+  "origin": "Pokémon",
+  "year": 1999,
+  "date": "1999 (Gold and Silver)",
+  "nature": "Literal",
+  "themes": "Birth · Discovery",
+  "description": "Pokémon eggs hatch into creatures after being carried by a trainer, introducing a system of breeding and discovery to the main series.",
+  "source": "Game Freak, Pokémon Gold and Silver (1999)",
+  "color": "#cbd6a4",
+  "style": "spots"
+}

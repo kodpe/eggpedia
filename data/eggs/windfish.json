@@ -1,0 +1,15 @@
+{
+  "id": "windfish",
+  "number": 14,
+  "name": "Wind Fish’s Egg",
+  "category": "Video games",
+  "origin": "The Legend of Zelda",
+  "year": 1993,
+  "date": "1993",
+  "nature": "Literal",
+  "themes": "Dream · Awakening",
+  "description": "A gigantic spotted egg rests atop Mount Tamaranch. It is central to the quest to awaken the Wind Fish and uncover the island’s nature.",
+  "source": "Nintendo, The Legend of Zelda: Link’s Awakening (1993)",
+  "color": "#e7c2ce",
+  "style": "spots"
+}

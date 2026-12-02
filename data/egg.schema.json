@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Eggpedia entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "number",
+    "name",
+    "category",
+    "origin",
+    "year",
+    "date",
+    "nature",
+    "themes",
+    "description",
+    "source",
+    "color",
+    "style"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "enum": [
+        "Mythology",
+        "Religion",
+        "Folklore",
+        "Literature",
+        "History",
+        "Art",
+        "Cinema",
+        "Comics",
+        "Video games",
+        "Science",
+        "Philosophy",
+        "Television",
+        "Music",
+        "Other"
+      ]
+    },
+    "origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "year": {
+      "type": "integer"
+    },
+    "date": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nature": {
+      "enum": [
+        "Literal",
+        "Symbolic",
+        "Related"
+      ]
+    },
+    "themes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "style": {
+      "enum": [
+        "cosmic",
+        "crack",
+        "needle",
+        "ornate",
+        "organic",
+        "spots",
+        "plain"
+      ]
+    }
+  }
+}

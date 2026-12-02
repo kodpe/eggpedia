@@ -1,0 +1,15 @@
+{
+  "id": "angel",
+  "number": 12,
+  "name": "Angel’s Egg",
+  "category": "Cinema",
+  "origin": "Mamoru Oshii",
+  "year": 1985,
+  "date": "1985",
+  "nature": "Literal",
+  "themes": "Faith · Mystery",
+  "description": "A girl protects a mysterious egg in a desolate world. Its contents and significance remain deliberately ambiguous.",
+  "source": "Angel’s Egg, directed by Mamoru Oshii (1985)",
+  "color": "#e6d9cd",
+  "style": "plain"
+}

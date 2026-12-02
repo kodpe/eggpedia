@@ -1,0 +1,15 @@
+{
+  "id": "dragon",
+  "number": 11,
+  "name": "Dragon’s Egg",
+  "category": "Literature",
+  "origin": "Robert L. Forward",
+  "year": 1980,
+  "date": "1980",
+  "nature": "Related",
+  "themes": "Cosmos · Evolution",
+  "description": "Dragon’s Egg is a neutron star inhabited by intelligent beings whose lives unfold much faster than human lives. The title invokes a cosmic egg.",
+  "source": "Robert L. Forward, Dragon’s Egg (1980)",
+  "color": "#c38359",
+  "style": "cosmic"
+}

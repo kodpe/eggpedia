@@ -1,0 +1,15 @@
+{
+  "id": "columbus",
+  "number": 8,
+  "name": "Egg of Columbus",
+  "category": "History",
+  "origin": "Europe",
+  "year": 1565,
+  "date": "1565 (published account)",
+  "nature": "Literal",
+  "themes": "Ingenuity · Parable",
+  "description": "An anecdote credits Columbus with making an egg stand upright by flattening its end, demonstrating how a solution seems obvious after discovery.",
+  "source": "Girolamo Benzoni, Historia del Mondo Nuovo (1565)",
+  "color": "#d8c6a0",
+  "style": "plain"
+}

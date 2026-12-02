@@ -1,0 +1,15 @@
+{
+  "id": "alien",
+  "number": 10,
+  "name": "Ovomorph",
+  "category": "Cinema",
+  "origin": "Alien",
+  "year": 1979,
+  "date": "1979",
+  "nature": "Literal",
+  "themes": "Parasite · Horror",
+  "description": "The alien egg shelters a facehugger that emerges when a potential host approaches. It is the beginning of a disturbing parasitic life cycle.",
+  "source": "Alien, directed by Ridley Scott (1979)",
+  "color": "#858d69",
+  "style": "organic"
+}
